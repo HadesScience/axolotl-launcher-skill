@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "axolotl": {
+      "url": "http://127.0.0.1:5219/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_AXOLOTL_MCP_TOKEN>"
+      }
+    }
+  }
+}
